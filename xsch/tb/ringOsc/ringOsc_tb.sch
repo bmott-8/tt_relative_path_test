@@ -18,10 +18,12 @@ C {devices/gnd.sym} -180 40 0 0 {name=l3 lab=GND}
 C {devices/code.sym} 200 -50 0 0 {name=SIM only_toplevel=false value="
 
 .control
+save all
 
 tran 0.1p 10n
 
-wrdata FILE.csv v(out)
+*wrdata FILE.csv v(out)
+plot V(out) I(V1)
 
 .endc
 .saveall
